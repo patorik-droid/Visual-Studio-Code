@@ -1,0 +1,46 @@
+body {
+  font-family: 'Roboto Slab', serif;
+  margin: 0;
+  padding: 0;
+  background-color: #babdeb;
+  text-align: center;
+}
+
+
+#container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-left: 1.4%;
+  font-size: 40px;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgb(245, 63, 72);
+  width: 48%; 
+  padding-bottom: 10px; 
+}
+
+
+img {
+  width: 30%;
+  margin: 1.4%;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+p a {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #602fd3;
+}
+
+p a:hover {
+  text-decoration: underline;
+}

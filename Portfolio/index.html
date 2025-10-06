@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Cecilia Pereira</div>
+        <ul>
+            <li><a href="#portfolio">PORTFOLIO</a></li>
+            <li><a href="#acerca">ACERCA DE MÍ</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <img src="IMG_20250708_202221.jpg" alt="Foto de Cecilia Pereira">
+        <h1>Cecilia</h1>
+        <p>Desarrolladora web</p>
+    </header>
+
+    <section id="portfolio" class="seccion-portfolio">
+        <h2>Mi Portfolio</h2>
+        <div class="botones-portfolio">
+            <a href="Landing Page/index.html" class="boton">Proyecto 1</a>
+            <a href="Instapet/index.html" class="boton">Proyecto 2</a>
+            <a href="CSS/index.html" class="boton">Proyecto 3</a>
+        </div>
+    </section>
+
+    <section id="acerca" class="seccion-acerca">
+        <h2>Acerca de mí</h2>
+        <p>
+            ¡Hola! Soy Cecilia Pereira, una apasionada del desarrollo web con interés en el diseño creativo y funcional. 
+            Me encanta aprender nuevas tecnologías y crear soluciones que sean intuitivas y atractivas para los usuarios.
+        </p>
+    </section>
+
+    <section id="contacto" class="seccion-contacto">
+        <h2>Contacto</h2>
+        <p>Si deseas ponerte en contacto conmigo, por favor completa el siguiente formulario:</p>
+        <form action="mailto:patorik@gmail.com" method="post" enctype="text/plain">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+            <button type="submit">Enviar</button>       
+            <button type="reset">Limpiar</button>
+        </form>
+    </section>
+
+    <footer> 
+        <p>&copy; 2025 Cecilia Pereira. Todos los derechos reservados.</p>  
+    </footer>
+</body>
+</html>
+
+
+
+
+
+

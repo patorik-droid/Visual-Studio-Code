@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InstaPet - Registro</title>
+  <style>
+    body { font-family: Leelawadee; margin: 2rem; background: #f9fafb; color: #111 }
+    form { max-width: 480px; background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.05) }
+    .field { margin-bottom: 1rem }
+    label { display: block; margin-bottom: 0.5rem }
+    input[type="text"], input[type="email"], input[type="password"], input[type="number"], select, textarea { width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px }
+    button { padding: 0.6rem 1rem; border: none; background: #228f5c; color: #fff; border-radius: 6px; cursor: pointer }
+    button:hover { opacity: 0.95 }
+  </style>
+</head>
+<body>
+  <h1>Bienvenido a InstaPet</h1>
+  <p>InstaPet es la comunidad para dueños de mascotas: registra a tu mascota para compartir fotos, cuidados y recibir recomendaciones.</p>
+
+  <form action="#" method="get" autocomplete="off">
+
+    <div class="field">
+      <label for="pet-name">Nombre de la mascota</label>
+      <input type="text" id="pet-name" name="petName" placeholder="Ej: Luna" required>
+    </div>
+
+    <div class="field">
+      <label>Edad de la mascota
+        <input type="number" name="petAge" placeholder="Ej: 3" min="0" step="1" required>
+      </label>
+    </div>
+
+    <div class="field">
+      <span>Género de la mascota:</span><br>
+      <label>
+        <input type="radio" name="genero" value="macho" required> Macho
+      </label>
+      <label>
+        <input type="radio" name="genero" value="hembra"> Hembra
+      </label>
+    </div>
+
+    <div class="field">
+        <label for="tipo">Tipo de mascota</label>
+        <select id="tipo" name="tipo_de_mascota" required>
+        <option value="gato">Gato</option>
+        <option value="perro">Perro</option>
+    <option value="otra">Otra</option>
+</select>
+</div>
+
+    <div class="field">
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+    </div>
+
+    <div class="field">
+      <label>Contraseña
+        <input type="password" name="password" placeholder="Crea una contraseña segura" required>
+      </label>
+    </div>
+
+    <div class="field">
+      <label>
+        <input type="checkbox" name="bases_y_condiciones" value="acepta" required> Acepto las bases y condiciones
+      </label>
+    </div>
